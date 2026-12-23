@@ -18,7 +18,7 @@ flowchart LR
 ```
 
 - **Laps come from the timer.** The export has no lap column. The importer starts a new lap when the lap timer drops from more than 5 seconds to under 1.
-- **A bad reading rejects its whole batch.** One impossible value returns a 422 error and nothing from that batch is saved, so a session never has silent gaps.
+- **A bad reading rejects its whole batch.** One impossible value returns a 422 error and nothing from that batch is saved, so a problem shows up right away instead of being half stored.
 - **Metrics are computed in the database.** A summary of 48,901 rows is one SQL query, not a download.
 
 ## Run It
